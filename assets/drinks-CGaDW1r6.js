@@ -1,0 +1,1 @@
+function e(e,t,n){return e.quantity_manual===null?Math.ceil(e.per_adult*t*(n/6)):e.quantity_manual}function t(e,t){return e.quantity_basis===`manual`?e.quantity_manual:Math.ceil(t[e.quantity_basis]*(100+e.margin_percent)/100)}export{t as n,e as t};
